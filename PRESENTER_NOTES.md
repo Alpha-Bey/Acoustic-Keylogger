@@ -1,6 +1,5 @@
-# Presenter notes — SonicKey v8 (about 5 minutes)
-
-## Before class
+# SonicKey v8 Presentation
+Before class
 
 - Start the app with the command in `README.md` and open Instant simulation.
 - Check the speakers and use a moderate volume; the simulated clips are intentionally brief.
