@@ -1,0 +1,4 @@
+file,simulated_label,sample_rate_hz,duration_s,assigned_resonance_hz,provenance
+simulated_a_16k.wav,A,16000,0.512,2825,Generated synthetic waveform; no physical keyboard recording
+simulated_j_16k.wav,J,16000,0.512,3155,Generated synthetic waveform; no physical keyboard recording
+simulated_space_16k.wav,Space,16000,0.512,4365,Generated synthetic waveform; no physical keyboard recording
